@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NyxOverBreaker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- En-tête principal -->
+<header class="main-header">
+  <div class="header-content">
+    <h1>NyxOverBreaker</h1>
+    <p class="header-tagline">Vectrex FM-1</p>
+    <p class="header-sub">Break chopper personnel</p>
+  </div>
+  <nav class="header-nav">
+    <a href="#device" class="nav-link">Device</a>
+    <a href="#functions" class="nav-link">Fonctions</a>
+    <a href="#emulator" class="nav-link">Émulateur</a>
+  </nav>
+</header>
+
+<!-- Section Devicebox FM-1 -->
+<section class="device-section">
+  <div class="container">
+    <div class="devicebox">
+      <div class="device" id="device">
+        <svg viewBox="0 0 1000 640" aria-hidden="true" focusable="false">
+          <!-- Panneau de fond -->
+          <rect x="4" y="4" width="992" height="320" rx="44" fill="#0a0a10"/>
+          
+          <!-- Logo alien stylisé NyxOverBreaker -->
+          <g class="logo-alien">
+            <path d="M500 100 C 300 100 150 300 150 500 C 150 620 300 720 500 720 C 620 720 770 620 770 500 C 770 300 620 100 500 100 Z" fill="none" stroke="#00ff88" stroke-width="20" stroke-linejoin="round"/>
+            <!-- Œil/lueur orange -->
+            <circle cx="500" cy="320" r="60" fill="#ff3366" opacity="0.8"/>
+            <!-- Détails -->
+            <path d="M500 150 C 400 150 350 200 350 300 C 350 350 400 400 500 400 C 600 400 650 350 650 300 C 650 200 600 150 500 150 Z" fill="none" stroke="#00ff88" opacity="0.4"/>
+            <path d="M500 250 C 450 250 400 300 400 350 C 400 400 450 450 500 450 C 550 450 600 400 600 350 C 600 300 550 250 500 250 Z" fill="none" stroke="#00ff88" opacity="0.3"/>
+            <line x1="500" y1="320" x2="500" y2="380" stroke="#00ff88" stroke-width="4"/>
+            <circle cx="460" cy="330" r="8" fill="#ff3366"/>
+            <circle cx="540" cy="330" r="8" fill="#ff3366"/>
+          </g>
+          
+          <!-- Contrôles -->
+          <g class="knob" transform="rotate(49.57 105 100)"><circle cx="105" cy="100" r="29" fill="#1a1a2e"/><circle cx="105" cy="100" r="33" fill="none"/><circle cx="105" cy="100" r="24" fill="#1f2124" stroke="#44474c" stroke-width="2"/><line x1="105" y1="81" x2="105" y2="91" stroke="#e8e8ea" stroke-width="3"/><text x="105" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#00ff88" pointer-events="none">MASTER</circle></g>
+          <g class="knob" transform="rotate(0 215 100)"><circle cx="215" cy="100" r="29" fill="#1a1a2e"/><circle cx="215" cy="100" r="33" fill="none"/><circle cx="215" cy="100" r="24" fill="#1f2124" stroke="#44474c" stroke-width="2"/><line x1="215" y1="81" x2="215" y2="91" stroke="#e8e8ea" stroke-width="3"/><text x="215" y="64" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#00ff88" pointer-events="none">SELECT</circle></g>
+          <g class="knob" transform="rotate(49.57 105 205)"><circle cx="105" cy="205" r="29" fill="#1a1a2e"/><circle cx="105" cy="205" r="33" fill="none"/><circle cx="105" cy="205" r="24" fill="#1f2124" stroke="#44474c" stroke-width="2"/><line x1="105" y1="186" x2="105" y2="196" stroke="#e8e8ea" stroke-width="3"/><text x="105" y="169" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#00ff88" pointer-events="none">PRESETS</circle></g>
+          <g class="knob" transform="rotate(0 215 205)"><circle cx="215" cy="205" r="29" fill="#1a1a2e"/><circle cx="215" cy="205" r="33" fill="none"/><circle cx="215" cy="205" r="24" fill="#1f2124" stroke="#44474c" stroke-width="2"/><line x1="215" y1="186" x2="215" y2="196" stroke="#e8e8ea" stroke-width="3"/><text x="215" y="169" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="600" fill="#00ff88" pointer-events="none">ALGO</circle></g>
+          
+          <!-- Boutons OCT -->
+          <rect x="58" y="258" width="210" height="58" rx="14" fill="#16161f"/>
+          <g class="ctl"><rect x="72" y="268" width="82" height="38" rx="9" fill="#0f0f17" stroke="#333"/><text x="113" y="292" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">OCT-</text></g>
+          <g class="ctl"><rect x="170" y="268" width="82" height="38" rx="9" fill="#0f0f17" stroke="#333"/><text x="211" y="292" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">OCT+</text></g>
+          
+          <!-- Écran FM-1 -->
+          <rect x="300" y="44" width="236" height="236" rx="26" fill="#0d0d12"/>
+          
+          <!-- Panneau effets -->
+          <rect x="568" y="160" width="400" height="140" rx="18" fill="#16161f"/>
+          <g class="ctl"><rect x="582" y="174" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="609" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">FX</text></g>
+          <g class="ctl"><rect x="645" y="174" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="672" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">SEL</text></g>
+          <g class="ctl"><rect x="708" y="174" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="735" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">ENV</text></g>
+          <g class="ctl"><rect x="771" y="174" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="798" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">LFO</text></g>
+          <g class="ctl"><rect x="834" y="174" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="861" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">EDIT</text></g>
+          <g class="ctl"><rect x="897" y="174" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="924" y="203" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">GLO</text></g>
+          <g class="ctl"><rect x="582" y="236" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="609" y="265" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">HOME</text></g>
+          <g class="ctl"><rect x="645" y="236" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="672" y="265" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">SAVE</text></g>
+          <g class="ctl"><rect x="708" y="236" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="735" y="265" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">ARP</text></g>
+          <g class="ctl"><rect x="771" y="236" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="798" y="265" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">SEQ</text></g>
+          <g class="ctl"><rect x="834" y="236" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="861" y="259" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">PLAY</text><text x="861" y="272" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">STOP</text></g>
+          <g class="ctl"><rect x="897" y="236" width="54" height="48" rx="9" fill="#0f0f17" stroke="#333"/><text x="924" y="265" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#00ff88" pointer-events="none">REC</text></g>
+          
+          <!-- Clavier -->
+          <rect x="36" y="340" width="928" height="270" rx="18" fill="#1a1a25"/>
+          <!-- touches noires -->
+          <g class="key-black"><rect x="82" y="356" width="44" height="89" rx="22" fill="#0d0d12"/></g>
+          <g class="key-black"><rect x="138" y="356" width="44" height="89" rx="22" fill="#0d0d12"/></g>
+          <g class="key-black"><rect x="195" y="356" width="44" height="89" rx="22" fill="#0d0d12"/></g>
+          <!-- touches blanches -->
+          <g class="key-white"><rect x="54" y="456" width="44" height="140" rx="22" fill="#1e1e30"/></g>
+          <g class="key-white"><rect x="110" y="456" width="44" height="140" rx="22" fill="#1e1e30"/></g>
+          <g class="key-white"><rect x="167" y="456" width="44" height="140" rx="22" fill="#1e1e30"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section Fonctions -->
+<section class="functions-section">
+  <div class="container">
+    <h2 class="section-title">Fonctions</h2>
+    <div class="functions-grid">
+      <div class="function-card">
+        <div class="func-icon">⚡</div>
+        <h3>MASTER</h3>
+        <div class="func-control"><div class="knob-small"/><span>Volume global</span></div>
+      </div>
+      <div class="function-card">
+        <div class="func-icon">🔧</div>
+        <h3>EFX & ALGO</h3>
+        <div class="func-control"><div class="knob-small"/><span>FX / Algorithme</span></div>
+      </div>
+      <div class="function-card">
+        <div class="func-icon">⌨️</div>
+        <h3>CLAVIER</h3>
+        <div class="func-control"><div class="knob-small"/><span>Touches</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section Émulateur -->
+<section class="emulator-section">
+  <div class="container">
+    <h2 class="section-title">Émulateur</h2>
+    <div class="emulator-controls">
+      <p>Lancer l'émulateur web : <a href="https://nyxover.github.io/loaf-breaker/emu/" target="_blank" class="btn-emulator">Ouvrir l'émulateur</a></p>
+      <p>Mode plein écran : <a href="https://nyxover.github.io/loaf-breaker/emu/" target="_blank" class="btn-emulator">Mode plein écran</a></p>
+    </div>
+    <p class="emulator-dimensions">Dimensions: max-width: 960px, max-height: 550px</p>
+  </div>
+</section>
+
+<footer class="main-footer">
+  <div class="container">
+    <p>NyxOverBreaker — Version personnelle du firmware LOAF BREAKER</p>
+    <p>Fork : perso/genres branch de nyxover/loaf-breaker | Release loaf-v0.9.102 avec fwsc nyxoverbreaker-0.9.102.fwsc</p>
+  </div>
+</footer>
+
+</body>
+</html>

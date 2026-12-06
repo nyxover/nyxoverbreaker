@@ -87,19 +87,27 @@ body {
   padding: 0;
 }
 
-/* SVG panel */
+/* SVG panel - dimensions verrouillées pour l'emulateur */
 #panel {
   width: 100%;
-  height: auto;
   max-width: 960px;
+  /* height: auto retiré - on utilise max-height ci-dessous */
+  max-height: 550px;
   margin: 0 auto;
   display: block;
 }
 
-/* Logo alien */
-.logo-alien {
-  padding: 20px;
-  background: var(--bg);
+/* On s'assure que l'SVG ne dépasse pas la zone du device */
+#panel svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 960px;
+}
+
+/* On limite la hauteur globale de l'SVG */
+#panel[aria-hidden] {
+  height: 550px;
 }
 
 .logo-alien path {

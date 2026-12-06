@@ -114,3 +114,5 @@ footer {
 }
 
 footer a { color: var(--green); }
+
+.card a { color: var(--orange); }

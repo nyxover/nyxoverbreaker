@@ -7,36 +7,42 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<!-- Scanlines CRT -->
 <div class="scanlines" aria-hidden="true"></div>
 
+<!-- En-tête -->
 <header class="top">
-  <img class="logo" src="WitcherAlien2.ico" alt="NyxOverBreaker">
+  <img class="logo" src="logo.svg" alt="NyxOverBreaker">
   <span class="top-tag">NyxOverBreaker</span>
 </header>
 
+<!-- Section héro vectorielle Wipeout Vectrex -->
 <section class="hero">
-  <svg class="hero" viewBox="0 0 960 320" role="img" aria-label="NYYOVERBREAKER, la vitesse en vecteurs">
+  <svg class="hero-svg" viewBox="0 0 960 320" role="img" aria-label="NyxOverBreaker, vector speed">
     <rect width="960" height="320" fill="#020a05"/>
-    <g stroke="#39ff14" stroke-opacity="0.16" stroke-width="1">
-      <line x1="0" y1="60" x2="960" y2="60"/><line x1="0" y1="120" x2="960" y2="120"/>
-      <line x1="0" y1="180" x2="960" y2="180"/><line x1="0" y1="240" x2="960" y2="240"/>
+    <g stroke="#39ff14" stroke-opacity="0.2" stroke-width="1">
+      <line x1="0" y1="60" x2="960" y2="60"/>
+      <line x1="0" y1="120" x2="960" y2="120"/>
+      <line x1="0" y1="180" x2="960" y2="180"/>
+      <line x1="0" y1="240" x2="960" y2="240"/>
       <line x1="0" y1="300" x2="960" y2="300"/>
     </g>
-    <g stroke="#39ff14" stroke-opacity="0.35" stroke-width="2">
-      <line x1="0" y1="320" x1="120" x2="840" y2="320"/>
-      <line x1="0" y1="320" x1="80" x2="880" y2="320"/>
-      <line x1="0" y1="320" x1="40" x2="920" y2="320"/>
+    <g stroke="#39ff14" stroke-opacity="0.4" stroke-width="2">
+      <line x1="0" y1="320" x1="120" y2="320"/>
+      <line x1="0" y1="320" x1="40" y2="320"/>
+      <line x1="0" y1="320" x1="80" y2="320"/>
     </g>
     <g filter="url(#glow)">
-      <polygon points="480,120 610,240 350,240" fill="none" stroke="#39ff14" stroke-width="7" stroke-linejoin="round"/>
-      <polygon points="480,120 610,240 350,240" fill="#39ff14" opacity="0.08"/>
+      <polygon points="480,120 610,240 350,240" fill="none" stroke="#39ff14" stroke-width="5" stroke-linejoin="round"/>
+      <polygon points="480,120 610,240 350,240" fill="#39ff14" opacity="0.06"/>
     </g>
     <g filter="url(#glow)">
       <path d="M60 250 C 240 90, 420 90, 660 210" fill="none" stroke="#ff6a00" stroke-width="5" stroke-linecap="round"/>
       <path d="M60 250 C 240 90, 420 90, 660 210" fill="none" stroke="#39ff14" stroke-width="2" stroke-dasharray="10 8"/>
     </g>
     <g filter="url(#glow)">
-      <polygon points="300,60 380,180 220,180" fill="none" stroke="#39ff14" stroke-width="4"/>
+      <polygon points="300,60 380,180 220,180" fill="none" stroke="#39ff14" stroke-width="3"/>
     </g>
     <defs>
       <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
@@ -46,35 +52,36 @@
     </defs>
   </svg>
 
-  <h1>NYYOVERBREAKER</h1>
+  <h1>NyxOverBreaker</h1>
   <p class="tagline">la vitesse, en vecteurs</p>
-  <p class="sub">le break chopper du FM-1, sur l&rsquo;écran vectoriel de la Vectrex</p>
+  <p class="sub">le break chopper du FM-1, sur l'écran vectoriel de la Vectrex</p>
 </section>
 
+<!-- Contenu principal -->
 <main>
   <section class="card">
     <h2>La machine</h2>
     <p>Le FM-1, transformé en break chopper: breaks découpés en tranches vectorielles, séquenceur,
-       kicks synthétiques, effets de distorsion, EQs, tails propres. Le tout sur l&rsquo;écran vectoriel
+       kicks synthétiques, effets de distorsion, EQs, tails propres. Le tout sur l'écran vectoriel
        monochrome de la Vectrex.</p>
   </section>
+
   <section class="card">
     <h2>Les kicks</h2>
     <p>Les presets du KICK menu, marqués <strong>(nyx)</strong>: E-HOUSE, ELECTRO, FRENCH et CHIPTUNE,
        plus la correction du tail CLEAN.</p>
   </section>
+
   <section class="card">
-    <h2>Le break</h2>
-    <p>Le breakseq, les breaks, les drums, les patterns: la musique, en vecteurs.</p>
-  </section>
-  <section class="card">
-    <h2>L&rsquo;émulateur web</h2>
-    <p>Teste le break sans la hardware: <a href="https://nyxover.github.io/loaf-breaker/emu/" target="_blank" rel="noopener">l&rsquo;émulateur web de NyxOverBreaker</a> dans ton navigateur.</p>
+    <h2>L'émulateur web</h2>
+    <p>Teste le break sans la hardware: <a href="https://nyxover.github.io/loaf-breaker/emu/" target="_blank" rel="noopener">émulateur web NyxOverBreaker</a> dans ton navigateur.</p>
   </section>
 </main>
 
+<!-- Pied de page -->
 <footer>
-  <p>NYYOVERBREAKER — ma version perso de LOAF BREAKER. <a href="https://github.com/nyxover/loaf-breaker">github.com/nyxover/loaf-breaker</a></p>
+  <p>NyxOverBreaker — ma version perso de LOAF BREAKER. <a href="https://github.com/nyxover/loaf-breaker">github.com/nyxover/loaf-breaker</a></p>
 </footer>
+
 </body>
 </html>

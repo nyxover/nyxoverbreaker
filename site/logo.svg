@@ -1,23 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="64" height="64">
   <defs>
     <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
       <feGaussianBlur stdDeviation="12" result="b"/>
-      <feMerge>
-        <feMergeNode in="b"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
   </defs>
-  <rect width="512" height="512" fill="#020a05"/>
-  <g stroke="#39ff14" stroke-opacity="0.25" stroke-width="1">
-    <line x1="0" y1="128" x2="512" y2="128"/>
-    <line x1="0" y1="256" x2="512" y2="256"/>
-    <line x1="0" y1="384" x2="512" y2="384"/>
-  </g>
-  <g filter="url(#glow)">
-    <path d="M40 400 A 216 216 0 0 1 472 400" fill="none" stroke="#39ff14" stroke-width="12" stroke-linecap="round"/>
-    <path d="M80 330 A 176 176 0 0 1 432 330" fill="none" stroke="#ff6a00" stroke-width="6" stroke-linecap="round"/>
-  </g>
-  <polygon points="256,96 356,316 156,316" fill="none" stroke="#39ff14" stroke-width="9" stroke-linejoin="round" filter="url(#glow)"/>
-  <polygon points="256,96 356,316 156,316" fill="#39ff14" opacity="0.08"/>
+  <!-- Silhouette de l'alien stylisée, sans fond (transparent) -->
+  <path d="M256 64 C 180 64 120 144 120 220 C 120 340 180 420 256 420 C 332 420 392 340 392 220 C 392 144 332 64 256 64 Z" fill="none" stroke="#39ff14" stroke-width="12" stroke-linejoin="round" filter="url(#glow)"/>
+  <circle cx="256" cy="280" r="24" fill="#ff6a00" filter="url(#glow)"/>
+  <path d="M256 340 L256 380" stroke="#39ff14" stroke-width="8" stroke-linecap="round"/>
+  <polygon points="240 360 272 360 256 395" fill="#39ff14" stroke="#39ff14" stroke-width="1"/>
 </svg>

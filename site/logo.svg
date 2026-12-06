@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" fill="#020a05"/>
+  <g stroke="#39ff14" stroke-opacity="0.25" stroke-width="1">
+    <line x1="0" y1="128" x2="512" y2="128"/>
+    <line x1="0" y1="256" x2="512" y2="256"/>
+    <line x1="0" y1="384" x2="512" y2="384"/>
+  </g>
+  <g filter="url(#glow)">
+    <path d="M40 400 A 216 216 0 0 1 472 400" fill="none" stroke="#39ff14" stroke-width="12" stroke-linecap="round"/>
+    <path d="M80 330 A 176 176 0 0 1 432 330" fill="none" stroke="#ff6a00" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <polygon points="256,96 356,316 156,316" fill="none" stroke="#39ff14" stroke-width="9" stroke-linejoin="round" filter="url(#glow)"/>
+  <polygon points="256,96 356,316 156,316" fill="#39ff14" opacity="0.08"/>
+</svg>

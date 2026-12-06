@@ -1,0 +1,14 @@
+# E-HOUSE is one detent left of the kick the FM-1 starts on (ROTTERDAM 3 -> E-HOUSE 2)
+wait 4200
+tap EDIT
+wait 600
+turn K1 -1 10
+wait 300
+expect kpreset 2
+shot 10_ehouse.png
+wav 10_ehouse.wav
+key w1 down
+wait 60
+key w1 up
+wait 1600
+wavstop

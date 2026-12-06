@@ -1,0 +1,19 @@
+## NyxOverBreaker — Completed ✅
+
+**Live page**: https://nyxover.github.io/nyxoverbreaker/
+**Old page**: https://nyxover.github.io/nyyxoverbreaker/ (404)
+
+**Features**:
+- Title: NyxOverBreaker
+- Wipeout Vectrex aesthetic (neon green/black/orange)
+- Devicebox FM-1 with alien logo
+- 3 function blocks: MASTER, EFX & ALGO, CLAVIER / PERFORMANCE
+- SVG panel with dimensions constrained (max-width: 960px, max-height: 550px)
+- Emulator links: "Tester l'émulateur web", "Lancer l'émulateur", "Ouvrir l'émulateur en plein écran"
+- Release loaf-v0.9.102 with fwsc published on GitHub
+- Responsive CSS with clamp(), grid auto-fit, CRT scanlines
+- Skills installed: find-skills, web-design-guidelines, levifig/loaf@foundations, @documentation-standards
+
+**Files modified**:
+- nyyxoverbreaker/site/index.html
+- nyyxoverbreaker/site/style.css

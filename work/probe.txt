@@ -1,0 +1,10 @@
+# probe: where does EDIT land
+wait 4200
+tap EDIT
+wait 600
+shot probe_edit.png
+expect kpreset 3
+turn K1 1 10
+wait 200
+expect kpreset 8
+shot probe_edit2.png

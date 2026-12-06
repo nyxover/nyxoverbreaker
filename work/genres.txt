@@ -1,0 +1,77 @@
+# LOAF BREAKER "genres": one WAV per built-in kick, in K1's round (after EDIT, the KICK menu's PRESET section).
+# The four new ones: E-HOUSE 2, ELECTRO 4, FRENCH 10, CHIPTUNE 11. kpreset is the table index.
+#   app/build/host/loaf-breaker_host.exe ../work/genres.txt app/build/genres
+wait 4200
+tap EDIT
+wait 600
+shot 00_rotterdam.png
+expect kpreset 3
+wav 00_rotterdam.wav
+key w1 down
+wait 60
+key w1 up
+wait 1600
+wavstop
+# ROTTERDAM -> ELECTRO
+turn K1 1 10
+wait 300
+expect kpreset 4
+shot 01_electro.png
+wav 01_electro.wav
+key w1 down
+wait 60
+key w1 up
+wait 1600
+wavstop
+# -> TERROR
+turn K1 1 10
+wait 300
+expect kpreset 6
+wav 02_terror.wav
+key w1 down
+wait 60
+key w1 up
+wait 1600
+wavstop
+# -> SPINE
+turn K1 1 10
+wait 300
+expect kpreset 7
+wav 03_spine.wav
+key w1 down
+wait 60
+key w1 up
+wait 1600
+wavstop
+# -> GABBER
+turn K1 1 10
+wait 300
+expect kpreset 9
+wav 04_gabber.wav
+key w1 down
+wait 60
+key w1 up
+wait 1600
+wavstop
+# -> FRENCH
+turn K1 1 10
+wait 300
+expect kpreset 10
+shot 05_french.png
+wav 05_french.wav
+key w1 down
+wait 60
+key w1 up
+wait 1600
+wavstop
+# -> CHIPTUNE
+turn K1 1 10
+wait 300
+expect kpreset 11
+shot 06_chiptune.png
+wav 06_chiptune.wav
+key w1 down
+wait 60
+key w1 up
+wait 1600
+wavstop

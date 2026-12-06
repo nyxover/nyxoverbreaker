@@ -1,0 +1,26 @@
+diff --git a/app/app.c b/app/app.c
+index 05c6788..9dec14d 100644
+--- a/app/app.c
++++ b/app/app.c
+@@ -2266,17 +2266,17 @@ typedef struct {
+ static const kt_x_t KT_X[KICK_PRESETS] = {
+     {1, {10, 0, -50, 0, 0, 0, 0, 0}, 1, 0, 0, 0, 0, 0, {0.5f, 0.5f, 0.5f}},           /* 909 */
+     {1, {0, 0, -30, 0, 25, 10, 0, 0}, 1, 0, 0, 0, 0, 0, {0.5f, 0.5f, 0.5f}},          /* TECHNO */
+-        {1, {0}, 0, 0, 0, 0, 0, 0, {KT_DB(3.0f), 0.5f, 0.5f}},                    /* E-HOUSE: KICK EQ LOW +3 dB */
++    {1, {0}, 1, 0, 0, 0, 0, 0, {KT_DB(3.0f), 0.5f, 0.5f}},                    /* E-HOUSE: CLEAN tail, KICK EQ LOW +3 dB */
+     {0, {0}, 0, 0, 0, 0, 0, 0, {0.5f, 0.5f, 0.5f}},                                          /* ROTTERDAM */
+-        {1, {0}, 0, 0, 0, 0, 0, 0, {0.5f, 0.5f, 0.5f}},                           /* ELECTRO */
++    {1, {0}, 1, 0, 0, 0, 0, 0, {0.5f, 0.5f, 0.5f}},                           /* ELECTRO */
+     {0, {0}, 0, 0, 0, 0, 0, 0, {0.5f, 0.5f, 0.5f}},                                          /* DISTORTO */
+     {1, {20, 12, -50, 0, 0, 0, 0, 0}, 1, 0, 0, 0, 0, 100, {KT_DB(5.0f), 0.5f, 0.5f}},              /* TERROR (TIME 12:
+                                           * 120 ms x 2^0.48, 167 ms) */
+     {1, {20, 12, -50, 0, 0, 0, 0, 0}, 0, 0, 0, 0, 0, 100, {KT_DB(5.0f), 0.5f, 0.5f}},              /* SPINE (CLASSIC) */
+     {1, {10, 0, -40, 0, 0, 0, 0, 0}, 1, 0, 0, 20, 60, 40, {0.5f, 0.5f, 0.5f}},   /* 909 DRIVE */
+     {1, {0}, 1, 0, 0, 15, 60, 70, {0.5f, 0.5f, 0.5f}},                        /* GABBER */
+-        {1, {0}, 0, 0, 0, 0, 0, 0, {0.5f, 0.5f, 0.5f}},                           /* FRENCH */
+-        {1, {0}, 0, 0, 0, 0, 0, 0, {0.5f, 0.5f, 0.5f}},                           /* CHIPTUNE */
++    {1, {0}, 1, 0, 0, 0, 0, 0, {0.5f, 0.5f, 0.5f}},                           /* FRENCH */
++    {1, {0}, 1, 0, 0, 0, 0, 0, {0.5f, 0.5f, 0.5f}},                           /* CHIPTUNE */
+ };
+ static int kt_extra(uint32_t p, int8_t *syn, kick_lab_t *lab, float *eq)   /* (after the SYNTH and the LAB cleared;
+                                           * 1: it has its own, the EQ set) */
